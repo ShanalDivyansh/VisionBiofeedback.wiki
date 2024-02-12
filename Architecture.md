@@ -30,7 +30,7 @@ The application features an intuitive and user-friendly interface designed to pr
 **OpenCV**: OpenCV provides tools for gesture recognition, which you can explore for recognizing specific exercise movements or gestures.
 **GUI Framework (Tkinter)**: For building the desktop application's graphical user interface.
 
-# Solution Overview
+# Solution Diagram
 <img width="987" alt="image" src="https://github.com/ShanalDivyansh/VisionBiofeedback/assets/118790051/9e5df217-4cd7-46a1-8a35-4b4a2352f944">
 
 <img width="1044" alt="image" src="https://github.com/ShanalDivyansh/VisionBiofeedback/assets/118790051/4d7ef3ad-ef65-4d34-93f7-9b7748145b59">
