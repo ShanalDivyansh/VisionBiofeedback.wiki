@@ -21,7 +21,7 @@
 | DeepLabCut Offline Testing With Different Controls | 🔶 | 60% |
 | DeepLabCut Offline Working | 🔶 | 80% |
 | DeepLabCut Live Setup | ✅ | 100% |
-| DeepLabCut Live Working | ✅ | 100% |
+| DeepLabCut Live Working | 🔶 | 60% |
 | Convert DeepLabCut GUI to CLI (Command Line Interface) for seamless integration with future projects | 🔶 | 5% |
 | Integrate support for multiple user accounts | ⛔️ | 0% |
 | Design intuitive GUI for exercise selection | ⛔️ | 0% |
