@@ -1,6 +1,6 @@
 # Project VisionBiofeedback Status Update
-## END of Spikes
-## Date:  2024-02-12 - 2024-02-26
+## END of Sprint2
+## Date:  2024-03-04 - 2024-03-24
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -14,23 +14,29 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
+| DeepLabCut Offline Setup | ✅ | 100% |
+| DeepLabCut Offline Labelling Test Video | ✅ | 100% |
+| DeepLabCut Offline Training Test Video | ✅ | 100% |
+| DeepLabCut Offline Testing With Same Controls (same camera, same lighting, same person)  | ✅ | 100% |
+| DeepLabCut Offline Testing With Different Controls | 🔶 | 60% |
+| DeepLabCut Offline Working | 🔶 | 80% |
+| DeepLabCut Live Setup | ✅ | 100% |
+| DeepLabCut Live Working | ✅ | 100% |
 | Convert DeepLabCut GUI to CLI (Command Line Interface) for seamless integration with future projects | 🔶 | 5% |
-| Develop CI/CD pipeline for automated deployment and continuous integration | ⛔️| 0% |
 | Integrate support for multiple user accounts | ⛔️ | 0% |
 | Design intuitive GUI for exercise selection | ⛔️ | 0% |
 | Implement feedback system to provide users with insights on their exercises | ⛔️ | 0% |
 
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
-
-At present, each team member has the DeepLabCut (DLC) Suite operational on their respective machines and is engaged in model training. This trained model will subsequently be exported and imported into DeepLabCut-Live for live tracking purposes. Initially, this procedure has been manually executed utilizing the existing GUI within DeepLabCut. Presently, we are undertaking the task of deconstructing the DLC-Live GUI and translating it into programmable commands, enabling seamless integration within our custom GUI.
+At present, the team has successfully deployed the DeepLabCut (DLC) Suite on individual machines and is actively engaged in model training. The trained model will subsequently be exported and integrated into DeepLabCut-Live for real-time tracking purposes. Currently, efforts are focused on transitioning from manual execution using the existing GUI within DeepLabCut to programmable commands, facilitating seamless integration within our custom GUI.
 
 ## Team Status Summary:
-The team will persist in the process of dissecting the DLC-Live GUI and converting it into executable commands, facilitating smooth incorporation into our tailored GUI. Concurrently address any detected issues within the application.
+The team is dedicated to deconstructing the DLC-Live GUI and translating it into executable commands, ensuring smooth incorporation into our tailored GUI. Simultaneously, any identified issues within the application are being addressed.
 
 ## Team Goals for the upcoming Sprint: 
-- Dissecting the DLC-Live GUI and converting it into executable commands
-- Address any detected issues within the application
+- Deconstructing the DLC-Live GUI and converting it into executable commands
+- Addressing any identified issues within the application
 
 
 ## Individual Team Member Status:
@@ -45,9 +51,8 @@ The team will persist in the process of dissecting the DLC-Live GUI and converti
 
 Description of activities in the past week and who was involved
 
-* Working group meeting (ALL) 02/14/2024 and 02/19/2024
-* Installation of DLC and DLC-Live (ALL) 02/15/2024
-* Frame-by-frame marking of exercise videos and training the model(ALL) 02/15/2024
+* Working group meetings (ALL)  
+* Frame-by-frame marking of exercise videos and training the model(ALL)
 
 ## Team Project Decisions:
 * No changes since last week
