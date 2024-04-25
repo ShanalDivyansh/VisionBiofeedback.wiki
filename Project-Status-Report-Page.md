@@ -1,6 +1,6 @@
 # Project VisionBiofeedback Status Update
-## END of Sprint3
-## Date:  2024-03-25 - 2024-04-08
+## END of Sprint4
+## Date:  2024-04-08 - 2024-04-24
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -22,41 +22,39 @@
 | DeepLabCut Offline Working | ✅ | 100% |
 | DeepLabCut Live Setup | ✅ | 100% |
 | DeepLabCut Live Working | ✅ | 100% |
-| Design intuitive GUI for exercise selection | 🔶 | 45% |
-| Design posture correction algorithms for Exercise 1 | 🔶 | 45% |
-| Design posture correction algorithms for Exercise 2 | 🔶 | 15% |
-| Implement a feedback system to provide users with insights on their exercises | 🔶 | 10% |
+| Design intuitive GUI for exercise selection | ✅ | 100% |
+| Design posture correction algorithms for Exercise 1 | ✅ | 100% |
+| Design posture correction algorithms for Exercise 2 | ✅ | 100% |
+| Implement a feedback system to provide users with insights on their exercises | ✅ | 100% |
 
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
-> The project has made significant strides in implementing DeepLabCut, achieving 100% completion for tasks including the offline setup, labeling, and training test videos, as well as testing with both the same and different individuals but under the same conditions like the same camera distance, same background, and similar lighting. Resulting in a fully functional offline system. Additionally, the live setup of DeepLabCut has been successfully established and tested, ensuring real-time tracking capabilities. However, progress varies for the development of the GUI for exercise selection and posture correction algorithms for Exercise 1 and 2, currently at 45% and 15% completion respectively. Furthermore, efforts towards implementing a feedback system to offer users insights on their exercises are underway, albeit at a relatively early stage with only 10% completion. Overall, the project is on track and ongoing work is required to refine and enhance user experience and feedback mechanisms.
+> The project has successfully completed all major features outlined in the sprint plan. DeepLabCut implementation has been achieved with 100% completion across all tasks, including offline setup, labeling, training test videos, and testing with both same and different controls. This ensures a fully functional offline system. Additionally, the live setup of DeepLabCut has been established and tested, enabling real-time tracking capabilities. The design of an intuitive GUI for exercise selection, as well as the development of posture correction algorithms for Exercise 1 and Exercise 2, has also been completed. Furthermore, a feedback system to provide users with insights on their exercises has been implemented successfully. Overall, the project is on track and has met all sprint goals.
 
 ## Team Status Summary:
-> Currently, our primary focus is on enhancing user experience and feedback mechanisms within the project. We are diligently working on designing an intuitive GUI for exercise selection, which is already at 45% completion, aiming to streamline the process for users. Additionally, our efforts are directed towards developing posture correction algorithms for both Exercise 1 and Exercise 2, with progress standing at 45% and 15% respectively. Furthermore, we are actively implementing a feedback system to provide users with valuable insights on their exercises, although this aspect is currently at an early stage of development, standing at 10% completion. Overall, our dedicated efforts are centered on improving usability and functionality to ensure a comprehensive and enriching experience for users engaging with the system.
+> The team has efficiently collaborated to achieve the goals set for this sprint. Each member has contributed significantly to different aspects of the project. The design of the GUI for exercise selection, posture correction algorithms for Exercises 1 and 2, and the implementation of the feedback system have been completed as planned. The team's dedication and cooperation have resulted in the successful completion of all tasks within the sprint timeline.
 
 ## Team Goals for the upcoming Sprint: 
-- Design intuitive GUI for exercise selection
-- Design posture correction algorithms for Exercise 1
-- Design posture correction algorithms for Exercise 2
-- Implement a feedback system to provide users with insights on their exercises
+No specific goals outlined as the sprint has ended successfully.
 
 
 ## Individual Team Member Status:
 
-* **Pranjal**: Create posture correction algorithms for Exercises 1 and 2 and integrate them into a feedback system providing real-time insights on user performance during exercises.
+* **Pranjal**: Successfully created posture correction algorithms for Exercises 1 and 2 and integrated them into the feedback system, providing real-time insights on user performance during exercises.
 
-* **Shanal**: Create posture correction algorithms for Exercises 1 and 2 and integrate them into a feedback system providing real-time insights on user performance during exercises.
+* **Shanal**: Successfully created posture correction algorithms for Exercises 1 and 2 and integrated them into the feedback system, providing real-time insights on user performance during exercises.
 
-* **Suraj**: Design a user-friendly GUI for exercise selection, focusing on simplicity and ease of navigation.
+* **Suraj**: Designed a user-friendly GUI for exercise selection, focusing on simplicity and ease of navigation.
 
 ## Past week team activities:
 
 Description of activities in the past week and who was involved
 
 * Working group meetings (ALL)  
-* Frame-by-frame marking of exercise videos and training the model(ALL)
-* Design a user-friendly GUI for exercise selection, focusing on simplicity and ease of navigation(Suraj)
-* Create posture correction algorithms for Exercises 1 and 2 and integrate them into a feedback system providing real-time insights on user performance during exercises(Shanal and Pranjal)
+* Finalizing project features (ALL)
+* Testing and debugging (ALL)
+* Finalizing GUI design and integration (Suraj)
+* Finalizing posture correction algorithms and feedback system integration (Shanal and Pranjal)
 
 ## Team Project Decisions:
 * No changes since last week
